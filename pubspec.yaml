@@ -1,0 +1,35 @@
+name: fluttter_simple_workspace
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  intl: 0.20.2
+  go_router: 16.1.0 # 라우터
+  signals: 6.0.2 # 상태관리
+
+  # design
+  super_tooltip: 2.1.0 # 툴팁
+  flutter_svg: 2.2.0 # svg
+  fluttertoast: 8.2.12 # 토스트
+  gap: 3.0.1 # 간격 조정
+  custom_refresh_indicator: 4.0.1 # 당겨서 새로고침
+  table_calendar: 3.2.0 # 캘린더
+  flutter_bounceable: 1.2.0 # 버튼 터치 효과
+
+dev_dependencies:
+  flutter_lints: 6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
